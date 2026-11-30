@@ -1,7 +1,7 @@
 version: '3.9'
 services:
   aivisspeech:
-    image: ghcr.io/aivis-project/aivisspeech-engine:nvidia-1.3.0-dev@sha256:344a5b065027c2b83f0146bfc598c4b2cb0807c7c92b7867ac6a0dea3dcfbe41
+    image: ghcr.io/aivis-project/aivisspeech-engine:nvidia-1.3.0-dev@sha256:a8b497c61d9b9c2760c1cd5764dac7fe4ffe51d28548c84bbf21a6e7c5dbcabe
     hostname: aivisspeech
     container_name: aivisspeech__aivisspeech
     restart: unless-stopped
